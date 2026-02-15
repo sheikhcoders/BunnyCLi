@@ -1,0 +1,27 @@
+{
+  "name": "bunny-cli",
+  "version": "1.0.0",
+  "description": "An open-source, free autonomous coding assistant CLI tool",
+  "main": "bunny-cli.js",
+  "type": "module",
+  "bin": {
+    "bunny": "./bunny-cli.js"
+  },
+  "scripts": {
+    "start": "node bunny-cli.js",
+    "dev": "node bunny-cli.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "cli",
+    "coding",
+    "assistant",
+    "autonomous",
+    "open-source",
+    "free"
+  ],
+  "author": "Bunny CLI Team",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
